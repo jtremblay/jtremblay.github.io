@@ -1,8 +1,34 @@
+- name: SNV post-processing
+  data_type: Genome and exome GVCFs
+  summary: >-
+    Family-based analysis of single nucleotide variants: joint genotyping, variant quality filtering, annotation
+    with VEP and prioritization with Exomiser. A Nextflow pipeline developed with the Ferlab team.
+  details: >-
+    This Nextflow pipeline analyzes GVCFs from multiple samples, family by family. It performs joint genotyping, tags
+    low-quality variants and normalizes the calls. It can then annotate variants with VEP, tag them by mode of
+    inheritance, and use phenotype data to prioritize likely disease-causing variants with Exomiser. Developed with the
+    Ferlab team.
+  links:
+    - { name: Code, url: "https://github.com/Ferlab-Ste-Justine/snv-post-processing" }
+
+- name: CNV post-processing
+  data_type: Copy number variant calls
+  summary: >-
+    Turns per-sample copy number variant calls into family-level calls, annotated with VEP and prioritized with
+    Exomiser. A Nextflow pipeline developed with the Ferlab team.
+  details: >-
+    This Nextflow pipeline takes copy number variants from per-sample VCFs to family-level, annotated and prioritized
+    calls. It normalizes and collapses CNV calls, merges samples into families, fills in missing genotypes, annotates
+    variants with VEP, classifies their mode of inheritance and prioritizes them with Exomiser. Developed with the
+    Ferlab team.
+  links:
+    - { name: Code, url: "https://github.com/Ferlab-Ste-Justine/cnv-post-processing" }
+
 - name: ShotgunMG
   data_type: Shotgun metagenomics
   summary: >-
     Co-assembles shotgun metagenomic libraries, annotates genes for taxonomy and function, and generates
-    metagenome-assembled genomes. Available as a Nextflow workflow.
+    metagenome-assembled genomes.
   details: >-
     Starting from shotgun metagenomic sequence libraries, raw reads are controlled for quality and co-assembled.
     Genes are predicted from the co-assembly and annotated for taxonomy and functions. Quality-controlled reads are
@@ -11,7 +37,7 @@
   page: /shotgunmg.html
   links:
     - { name: User guide, url: /shotgunmg_guide_v1.3.2.html }
-    - { name: Nextflow code, url: "https://github.com/jtremblay/ShotgunMG" }
+    - { name: Code, url: "https://github.com/jtremblay/meco_pipeline" }
     - { name: "Paper (2022)", url: "https://doi.org/10.1093/bib/bbac443" }
 
 - name: AmpliconTagger
@@ -27,12 +53,3 @@
     - { name: User guide, url: /amplicontagger_guide.html }
     - { name: Code, url: "https://github.com/jtremblay/meco_pipeline" }
     - { name: "Paper (2019)", url: "https://doi.org/10.1093/gigascience/giz146" }
-
-- name: Whole genome assembly
-  data_type: PacBio long reads
-  summary: >-
-    Generates a genome assembly from long PacBio reads. For bacterial genomes, accuracy and completeness
-    are usually around 99.999%.
-  details: >-
-    Starting from long PacBio reads, this pipeline generates a genome assembly. PacBio assemblies usually achieve
-    about 99.999% accuracy and completeness for bacterial genomes.

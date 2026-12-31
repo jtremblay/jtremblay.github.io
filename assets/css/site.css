@@ -23,6 +23,7 @@ html { scroll-padding-top: calc(var(--header) + 8px); -webkit-text-size-adjust: 
 body { margin: 0; background: var(--bg); color: var(--text); font: 400 17px/1.7 var(--body); overflow-wrap: break-word; }
 h1, h2, h3 { margin: 0; color: var(--strong); font-family: var(--heading); font-weight: 600; line-height: 1.25; text-wrap: balance; }
 p { margin: 0 0 1em; }
+strong { color: var(--strong); }
 ul { margin: 0; padding: 0; list-style: none; }
 img, svg { display: block; max-width: 100%; }
 img { height: auto; }
@@ -91,10 +92,6 @@ main:focus { outline: none; }
 .viz-card:hover img { transform: scale(1.03); }
 .viz-body { padding: 24px 26px 28px; }
 .viz-body h2, .viz-body h3 { margin-bottom: 8px; font-size: 1.3rem; }
-
-.tutorial-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 36px 56px; }
-.tutorial-list h3 { margin-bottom: 8px; font-size: 1.3rem; }
-.tutorial-list p { margin: 0; }
 
 .publication-list li { display: grid; grid-template-columns: 84px 1fr; padding: 22px 0; border-top: 1px solid var(--line); }
 .publication-list li:last-child { border-bottom: 1px solid var(--line); }

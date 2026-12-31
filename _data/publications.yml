@@ -1,3 +1,8 @@
+- year: 2025
+  title: Cooperation between the Hippo and MAPK pathway activation drives acquired resistance to TEAD inhibition
+  authors: Paul, Hagenbeek, Tremblay, et al
+  venue: Nature Communications
+  url: https://doi.org/10.1038/s41467-025-56634-y
 - year: 2022
   title: "High-resolution shotgun metagenomics: the more data, the better?"
   authors: Tremblay, Schreiber, Greer
@@ -8,16 +13,11 @@
   authors: Tremblay, Yergeau
   venue: GigaScience
   url: https://doi.org/10.1093/gigascience/giz146
-- year: 2019
-  title: Metagenomic and metatranscriptomic responses of natural oil degrading bacteria in the presence of dispersants
-  authors: Tremblay, Fortin, Elias, Wasserscheid, King, Lee, Greer
-  venue: Environmental Microbiology
-  url: https://doi.org/10.1111/1462-2920.14609
-- year: 2019
-  title: Metagenomic Data Mining in Oil Spill Studies
-  authors: Tremblay, Greer
-  venue: Comprehensive Biotechnology, 3rd edition (book chapter)
-  url: https://doi.org/10.1016/B978-0-444-64046-8.00480-8
+- year: 2018
+  title: Gut bacterial microbiota and its resistome rapidly recover to basal state levels after short-term amoxicillin-clavulanic acid treatment in healthy adults
+  authors: MacPherson, Mathieu, Tremblay, Champagne, Nantel, Girard, Tompkins
+  venue: Scientific Reports
+  url: https://doi.org/10.1038/s41598-018-29229-5
 - year: 2017
   title: Chemical dispersants enhance the activity of oil- and gas condensate-degrading marine bacteria
   authors: Tremblay, Yergeau, Fortin, Cobanli, Elias, King, Lee, Greer
@@ -28,3 +28,8 @@
   authors: Tremblay, Singh, Fern, Kirton, He, Woyke, Lee, Chen, Dangl, Tringe
   venue: Frontiers in Microbiology
   url: https://doi.org/10.3389/fmicb.2015.00771
+- year: 2012
+  title: Defining the core <em>Arabidopsis thaliana</em> root microbiome
+  authors: Lundberg, Lebeis, Paredes, Yourstone, Gehring, Malfatti, Tremblay, et al
+  venue: Nature
+  url: https://doi.org/10.1038/nature11237

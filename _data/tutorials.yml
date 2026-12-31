@@ -1,6 +1,0 @@
-- name: "Single-cell RNA-seq, part 1"
-  url: /scrna_tutorial_part_1.html
-  summary: Download 10X Genomics data, run the bioinformatics workflow, and load the results into R with Seurat.
-- name: "Single-cell RNA-seq, part 2"
-  url: /scrna_tutorial_part_2.html
-  summary: Quality control of the single-cell data in R.
