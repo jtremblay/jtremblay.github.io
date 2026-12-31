@@ -1,8 +1,18 @@
----
-# Remember to set production_url in your _config.yml file!
-title : Sitemap
----
-{% for page in site.pages %}
-{{site.production_url}}{{ page.url }}{% endfor %}
-{% for post in site.posts %}
-{{site.production_url}}{{ post.url }}{% endfor %}
+https://jtremblay.github.io/
+https://jtremblay.github.io/pipelines.html
+https://jtremblay.github.io/shotgunmg.html
+https://jtremblay.github.io/shotgunmg_guide_v1.3.2.html
+https://jtremblay.github.io/amplicontagger.html
+https://jtremblay.github.io/amplicontagger_guide_v1.3.2.html
+https://jtremblay.github.io/scrna_tutorial_part_1.html
+https://jtremblay.github.io/scrna_tutorial_part_2.html
+https://jtremblay.github.io/viz/
+https://jtremblay.github.io/viz/prenomsqc/prenomsqc.html
+https://jtremblay.github.io/viz/taxonomy_SCE004/taxonomy_bars_16S.html
+https://jtremblay.github.io/viz/taxonomy_SCE004/taxonomy_bars_ITS.html
+https://jtremblay.github.io/viz/taxonomy_SCE004/taxonomy_lines_16S.html
+https://jtremblay.github.io/viz/taxonomy_SCE004/taxonomy_lines_ITS.html
+https://jtremblay.github.io/viz/taxonomy_AAD/taxonomy_bars.html
+https://jtremblay.github.io/viz/taxonomy_AAD/taxonomy_lines.html
+https://jtremblay.github.io/PipelineViewer/amplicontagger.html
+https://jtremblay.github.io/PipelineViewer/shotgunmg.html

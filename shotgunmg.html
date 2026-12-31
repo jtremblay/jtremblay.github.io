@@ -1,250 +1,44 @@
+---
+layout: page
+title: ShotgunMG
+lead: A pipeline for high-resolution shotgun metagenomics.
+description: ShotgunMG, a bioinformatics pipeline for high-resolution shotgun metagenomics. Nextflow workflow, user guides, containers and paper.
+---
+{% assign pipeline = site.data.pipelines | where: "name", "ShotgunMG" | first %}
+<p>{{ pipeline.details }}</p>
 
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+<section class="block">
+  <h2>User guides</h2>
+  <ul class="plain-list">
+    <li><a href="/shotgunmg_guide_v1.3.2.html">ShotgunMG user guide v1.3.2</a> (latest)</li>
+    <li><a href="/shotgunmg_guide_v1.3.1.html">ShotgunMG user guide v1.3.1</a></li>
+    <li><a href="/shotgunmg_guide_v1.3.0.html">ShotgunMG user guide v1.3.0</a></li>
+  </ul>
+</section>
 
-    <title>ShotgunMG pipeline</title>
-    
-    <meta name="Shotgun metagenomic bioinformatics pipeline" content="Shotgun metagenomics, shotgun metagenomic pipeline, high-resolution shotgun metagenomics pipeline, de-novo metagenomic assembly. Julien Tremblay.">
+<section class="block">
+  <h2>Code and containers</h2>
+  <ul class="plain-list">
+    <li><a href="https://github.com/jtremblay/ShotgunMG">ShotgunMG as a Nextflow pipeline</a></li>
+    <li><a href="https://github.com/jtremblay/meco_pipeline">meco_pipeline</a>, the original pipeline wrapper</li>
+    <li><a href="https://github.com/jtremblay/meco_tools">meco_tools</a>, the scripts the pipeline relies on</li>
+    <li><a href="https://hub.docker.com/r/julio514/ubuntu">Ubuntu 22.04 Docker image</a> with what is needed to run the pipeline</li>
+    <li><a href="https://hub.docker.com/r/julio514/centos">CentOS 7 Docker image</a> with a functional implementation of the pipeline</li>
+  </ul>
+</section>
 
-    <!-- Enable responsive viewport -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<section class="block">
+  <h2>Pipeline diagrams</h2>
+  <ul class="plain-list">
+    <li><a href="/PipelineViewer/shotgunmg.html">All steps</a></li>
+    <li><a href="/PipelineViewer/shotgunmg_part1.html">Steps 1 to 6 only</a></li>
+  </ul>
+</section>
 
-    <!-- Bootstrap styles -->
-    <link href="/assets/themes/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Optional theme -->
-    <link href="/assets/themes/bootstrap/css/bootstrap-theme.min.css" rel="stylesheet">
-    <!-- Sticky Footer -->
-    <link href="/assets/themes/bootstrap/css/bs-sticky-footer.css" rel="stylesheet">
-    
-    <!-- Custom styles -->
-    <link href="/assets/themes/bootstrap-3/css/style.css?body=1" rel="stylesheet" type="text/css" media="all">
-
-    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-      <script src="https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js"></script>
-    <![endif]-->
-
-    <!-- Fav and touch icons -->
-    <!-- Update these with your own images
-      <link rel="shortcut icon" href="images/favicon.ico">
-      <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-      <link rel="apple-touch-icon" sizes="72x72" href="images/apple-touch-icon-72x72.png">
-      <link rel="apple-touch-icon" sizes="114x114" href="images/apple-touch-icon-114x114.png">
-    -->
-
-    <!-- atom & rss feed -->
-    <link href="/atom.xml" type="application/atom+xml" rel="alternate" title="Sitewide ATOM Feed">
-    <link href="/rss.xml" type="application/rss+xml" rel="alternate" title="Sitewide RSS Feed">
-
-  </head>
-
-  <body>
-    <div id="wrap">
-      <nav class="navbar navbar-default" role="navigation">
-        <!-- Brand and toggle get grouped for better mobile display -->
-        <div class="navbar-header">
-          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#jb-navbar-collapse">
-            <span class="sr-only">Toggle navigation</span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-          </button>
-          <!--<a class="navbar-brand" href="/">Jekyll Bootstrap</a>-->
-        </div>
-
-        <!-- Collect the nav links, forms, and other content for toggling -->
-        <div class="collapse navbar-collapse" id="jb-navbar-collapse">
-          <ul class="nav navbar-nav">
-
-            <ul class="ch-grid">
-              <li>
-                <div class="ch-item ch-img-0">
-                  <div class="ch-info-wrap">
-                    <div class="ch-info">
-                      <div class="ch-info-front ch-img-0"><h4>Home</h4></div>
-                      <div class="ch-info-back">
-                        <a href="/index.html"><h3>Home</h3></a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </li>
-
-              <li>
-                <div class="ch-item ch-img-1">
-                  <div class="ch-info-wrap">
-                    <div class="ch-info">
-                      <div class="ch-info-front ch-img-1"><h4>Archive</h4></div>
-                      <div class="ch-info-back">
-                        <a href="/archive.html"><h3>Archive</h3></a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </li>
-
-              <!--
-              <li>
-                <div class="ch-item ch-img-2">
-                  <div class="ch-info-wrap">
-                    <div class="ch-info">
-                      <div class="ch-info-front ch-img-2"><h4>Categories</h4></div>
-                      <div class="ch-info-back">
-                        <a href="/categories.html"><h3>Categories</h3></a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </li>
-              -->
-
-              <li>
-                <div class="ch-item ch-img-3">
-                  <div class="ch-info-wrap">
-                    <div class="ch-info">
-                      <div class="ch-info-front ch-img-3"><h4>Tutorials</h4></div>
-                      <div class="ch-info-back">
-                        <a href="/tutorials.html"><h3>Tutorials</h3></a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </li>
-
-              <li>
-                <div class="ch-item ch-img-4">
-                  <div class="ch-info-wrap">
-                    <div class="ch-info">
-                      <div class="ch-info-front ch-img-4"><h4>Tags</h4></div>
-                      <div class="ch-info-back">
-                        <a href="/tags.html"><h3>Tags</h3></a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </li>
-
-              <li>
-                <div class="ch-item ch-img-5">
-                  <div class="ch-info-wrap">
-                    <div class="ch-info">
-                      <div class="ch-info-front ch-img-5"><h4>Pipelines</h4></div>
-                      <div class="ch-info-back">
-                        <a href="/pipelines.html"><h3>Pipelines</h3></a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </li>
-              
-              <li>
-                <div class="ch-item ch-img-6">
-                  <div class="ch-info-wrap">
-                    <div class="ch-info">
-                      <div class="ch-info-front ch-img-6"><h4>Viz</h4></div>
-                      <div class="ch-info-back">
-                        <a href="/viz/index.html"><h3>Viz</h3></a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </li>
-
-            </ul>
-
-            <!--<li><a href="/archive.html">Archive</a></li>
-
-            <li><a href="/categories.html">Categories</a></li>
-
-            <li><a href="/pages.html">Pages</a></li>
-
-            <li><a href="/tags.html">Tags</a></li>
-            -->
-
-          </ul>
-          <form class="navbar-form navbar-right" role="search">
-            <div class="form-group">
-              <input type="text" class="form-control" placeholder="Search">
-            </div>
-            <button type="submit" class="btn btn-default">Submit</button>
-          </form>
-        </div><!-- /.navbar-collapse -->
-      </nav>
-
-      <div class="container">
-        
-<div class="page-header">
-
-  <p><a href='https://ca.linkedin.com/pub/julien-tremblay/35/888/32b'><img src='images/linkedin.png' alt='linkedin' width='42' height='42'></a>
-    <a href='https://scholar.google.ca/citations?user=sbA3Bh8AAAAJ&hl=en&oi=ao'><img src='images/gscholar.png' alt='gscholar' width='42' height='42'></a>
-    <a href='https://twitter.com/julio_514'><img src='images/twitter.png' alt='twitter' width='42' height='42'></a>
-    <a href='https://github.com/jtremblay'><img src='images/github.png' alt='github' width='120' height='42'></a>
-    <a href='https://bitbucket.org/jtremblay514/'><img src='images/bitbucket_icon.png' alt='bbucket' width='42' height='42'></a>
-    <a href='https://hub.docker.com/u/julio514'><img src='images/dockerhub.png' alt='github' width='42' height='42'></a>
-  </p>
-
-</div>
-
-<div class="row">
-   <div class="col-xs-12">
-
-      <h2 id="sample-posts">ShotgunMG</h2>
-
-
-      <p>This is the ShotgunMG home page.</p>
-
-      <p>The ShotgunMG project holds in two code repositories:</p>
-      <ul class="posts">
-                 <li><span><a href="https://github.com/jtremblay/ShotgunMG"> Now available as a Nextflow pipeline! </a>.</span></li>
-      </ul>
-      <ul class="posts">
-                 <li><span><a href="https://hub.docker.com/r/julio514/centos"> CentOS 7 Docker image with a functional implementation of the pipelne </a>.</span></li>
-                 <li><span><a href="https://bitbucket.org/jtremblay514/nrc_pipeline_public"> One holding the code of the pipeline wrapper </a>.</span></li>
-                 <li><span><a href="https://bitbucket.org/jtremblay514/nrc_tools_public"> One for the scripts it relies on</a>.</span></li>
-                 <li><span>An additional repository contains the <a href="https://bitbucket.org/jtremblay514/nrc_resources_public"> Third software packages module install scripts</a>.</span></li>
-                 <li><span><a href="shotgunmg_guide_v1.3.0.html">The ShotgunMG user guide v1.3.0</a>.</span></li>
-                 <li><span><a href="shotgunmg_guide_v1.3.1.html">The ShotgunMG user guide v1.3.1</a>.</span></li>
-                 <li><span><a href="shotgunmg_guide_v1.3.2.html">The ShotgunMG user guide v1.3.2</a>.</span></li>
-      </ul>
-      <p><a href="http://jtremblay.github.io/PipelineViewer/shotgunmg.html"> Diagram of ShotgunMG pipeline - all steps.</a></p>
-      <p><a href="http://jtremblay.github.io/PipelineViewer/shotgunmg_part1.html"> Diagram of ShotgunMG pipeline - only steps 1 to 6.</a></p>
-      <p><a href="https://www.biorxiv.org/content/10.1101/2022.04.19.488797v3">Preprint of the manuscript describing (among others) the pipeline methodology.</a></p>
- 
-   </div>
-</div>
-
-
-      </div>
-
-    </div>
-
-    <div id="footer">
-      <div class="container">
-          <p><h7>&copy; 2022 Julien Tremblay</h7>
-          <!--with help from <a href="http://jekyllbootstrap.com" target="_blank" title="The Definitive Jekyll Blogging Framework">Jekyll Bootstrap</a>
-          and <a href="http://getbootstrap.com" target="_blank">Bootstrap</a>-->
-        </p>
-      </div>
-    </div>
-    
-
-    <!-- Latest compiled and minified JavaScript, requires jQuery 1.x (2.x not supported in IE8) -->
-    <!-- Placed at the end of the document so the pages load faster -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-    <script src="/assets/themes/bootstrap-3/bootstrap/js/bootstrap.min.js"></script>
-    <script>
-        (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-            (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-            m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-        })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-        ga('create', 'UA-75399562-1', 'auto');
-        ga('send', 'pageview');
-    </script>
-  </body>
-</html>
-
+<section class="block">
+  <h2>Paper</h2>
+  <ul class="plain-list">
+    <li><a href="https://doi.org/10.1093/bib/bbac443">High-resolution shotgun metagenomics: the more data, the better?</a> Briefings in Bioinformatics, 2022</li>
+    <li><a href="https://www.biorxiv.org/content/10.1101/2022.04.19.488797v3">Preprint</a> on bioRxiv</li>
+  </ul>
+</section>

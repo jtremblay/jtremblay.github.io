@@ -1,0 +1,18 @@
+<section class="section" id="about">
+  <h2 class="section-title">About <span class="accent">me</span></h2>
+  <div class="about">
+    <div class="about-text">
+      <p class="lead">I am an expert in bioinformatics data science with more than 10 years of experience in genomics, metagenomics, transcriptomics and microbiome studies.</p>
+      <p>I have a deep knowledge of bioinformatics pipelines: their architecture, engineering, design and implementation for processing massive datasets, including integration with workflow management systems and job schedulers.</p>
+      <p>I also have in-depth expertise in high-throughput sequencing, including industry trends and practices, and I develop visualizations for many kinds of data.</p>
+    </div>
+    <dl class="skills">
+      {% for group in site.data.skills %}
+      <div>
+        <dt>{{ group.name }}</dt>
+        <dd>{{ group.items | join: ", " }}</dd>
+      </div>
+      {% endfor %}
+    </dl>
+  </div>
+</section>

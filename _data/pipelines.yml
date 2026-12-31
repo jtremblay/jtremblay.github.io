@@ -1,0 +1,38 @@
+- name: ShotgunMG
+  data_type: Shotgun metagenomics
+  summary: >-
+    Co-assembles shotgun metagenomic libraries, annotates genes for taxonomy and function, and generates
+    metagenome-assembled genomes. Available as a Nextflow workflow.
+  details: >-
+    Starting from shotgun metagenomic sequence libraries, raw reads are controlled for quality and co-assembled.
+    Genes are predicted from the co-assembly and annotated for taxonomy and functions. Quality-controlled reads are
+    then mapped back to the co-assembly to estimate contig and gene abundance for each library or sample.
+    Metagenome-assembled genomes (MAGs) are generated as well.
+  page: /shotgunmg.html
+  links:
+    - { name: User guide, url: /shotgunmg_guide_v1.3.2.html }
+    - { name: Nextflow code, url: "https://github.com/jtremblay/ShotgunMG" }
+    - { name: "Paper (2022)", url: "https://doi.org/10.1093/bib/bbac443" }
+
+- name: AmpliconTagger
+  data_type: 16S, 18S and ITS rRNA amplicons
+  summary: >-
+    Processes rRNA and other marker gene amplicon reads, from raw sequences to taxonomic profiles and
+    diversity metrics.
+  details: >-
+    Starting from amplicon reads, this pipeline follows the procedures described in our rRNA amplicon paper,
+    published in GigaScience.
+  page: /amplicontagger.html
+  links:
+    - { name: User guide, url: /amplicontagger_guide.html }
+    - { name: Code, url: "https://github.com/jtremblay/meco_pipeline" }
+    - { name: "Paper (2019)", url: "https://doi.org/10.1093/gigascience/giz146" }
+
+- name: Whole genome assembly
+  data_type: PacBio long reads
+  summary: >-
+    Generates a genome assembly from long PacBio reads. For bacterial genomes, accuracy and completeness
+    are usually around 99.999%.
+  details: >-
+    Starting from long PacBio reads, this pipeline generates a genome assembly. PacBio assemblies usually achieve
+    about 99.999% accuracy and completeness for bacterial genomes.

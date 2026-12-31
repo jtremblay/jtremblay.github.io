@@ -1,0 +1,8 @@
+- name: Languages
+  items: [R, Python, Bash, Perl, JavaScript]
+- name: Fields
+  items: [Genomics, Metagenomics, Microbiome studies, RNA-seq, scRNA-seq]
+- name: Methods
+  items: [Statistics, Machine learning, Data visualization, High performance computing]
+- name: Workflow systems
+  items: [Nextflow, GenPipes]

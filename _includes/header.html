@@ -1,0 +1,16 @@
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="logo" href="/"><span class="logo-mark" aria-hidden="true">J</span>Julien Tremblay</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-button-bars" aria-hidden="true"></span><span class="visually-hidden">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        {% for item in site.data.navigation %}
+        {% assign here = page.url | replace: "index.html", "" %}
+        <li><a href="{{ item.url }}"{% if item.page and here == item.page %} aria-current="true"{% endif %}>{{ item.name }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>

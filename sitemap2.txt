@@ -13,6 +13,5 @@ https://jtremblay.github.io/viz/index.html
 https://jtremblay.github.io/viz/prenomsqc.html
 https://jtremblay.github.io/amplicontagger.html
 https://jtremblay.github.io/amplicontagger_guide.html
-https://jtremblay.github.io/pages.html
 https://jtremblay.github.io/PipelineViewer/amplicontagger.html
 https://jtremblay.github.io/pipelines.html

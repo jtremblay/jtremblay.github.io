@@ -1,0 +1,13 @@
+{% assign level = include.level | default: "h3" %}
+<ul class="viz-grid">
+  {% for viz in site.data.visualizations %}
+  <li class="viz-card">
+    <a class="viz-image" href="{{ viz.links.first.url }}" tabindex="-1" aria-hidden="true"><img src="{{ viz.image }}" alt="" width="960" height="600" loading="lazy"></a>
+    <div class="viz-body">
+      <{{ level }}>{{ viz.name }}</{{ level }}>
+      <p>{{ viz.summary }}</p>
+      {% include links.html links=viz.links context=viz.name %}
+    </div>
+  </li>
+  {% endfor %}
+</ul>

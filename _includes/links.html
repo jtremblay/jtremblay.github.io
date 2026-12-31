@@ -1,0 +1,5 @@
+<ul class="link-list">
+  {% for link in include.links %}
+  <li><a href="{{ link.url }}">{{ link.name }}{% if include.context %}<span class="visually-hidden"> for {{ include.context }}</span>{% endif %}</a></li>
+  {% endfor %}
+</ul>

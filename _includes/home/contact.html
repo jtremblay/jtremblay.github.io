@@ -1,0 +1,10 @@
+<section class="section" id="contact">
+  <h2 class="section-title">Get in <span class="accent">touch</span></h2>
+  <p class="lead">You can reach me or follow my work here.</p>
+  <ul class="profile-list">
+    {% for profile in site.data.profiles %}
+    {% capture icon %}icons/{{ profile.icon }}.svg{% endcapture %}
+    <li><a href="{{ profile.url | escape }}">{% include {{ icon }} %}{{ profile.name }}</a></li>
+    {% endfor %}
+  </ul>
+</section>

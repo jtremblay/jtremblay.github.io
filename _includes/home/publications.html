@@ -1,0 +1,15 @@
+<section class="section" id="publications">
+  <h2 class="section-title">Selected <span class="accent">publications</span></h2>
+  <ul class="publication-list">
+    {% for paper in site.data.publications %}
+    <li>
+      <span class="publication-year">{{ paper.year }}</span>
+      <div>
+        <h3><a href="{{ paper.url }}">{{ paper.title }}</a></h3>
+        <p>{{ paper.authors }}. <cite>{{ paper.venue }}</cite></p>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="more"><a href="https://scholar.google.ca/citations?user=sbA3Bh8AAAAJ&amp;hl=en&amp;oi=ao">Full list on Google Scholar</a></p>
+</section>

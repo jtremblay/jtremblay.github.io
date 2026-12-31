@@ -1,0 +1,28 @@
+- name: Pipeline Viewer
+  image: /assets/img/viz-pipeline-viewer.webp
+  summary: Every step of a bioinformatics pipeline and how the steps depend on each other, as an interactive network.
+  links:
+    - { name: AmpliconTagger, url: /PipelineViewer/amplicontagger.html }
+    - { name: ShotgunMG, url: /PipelineViewer/shotgunmg.html }
+
+- name: First names in Québec
+  image: /assets/img/viz-first-names.webp
+  summary: The 100 most popular first names given at birth in the province of Québec, from 1980 to 2019.
+  links:
+    - { name: Explore the names, url: /viz/prenomsqc/prenomsqc.html }
+
+- name: Silage microbiome
+  image: /assets/img/viz-silage.webp
+  summary: How bacterial (16S) and fungal (ITS) communities change over 64 days of corn silage fermentation.
+  links:
+    - { name: 16S bar charts, url: /viz/taxonomy_SCE004/taxonomy_bars_16S.html }
+    - { name: ITS bar charts, url: /viz/taxonomy_SCE004/taxonomy_bars_ITS.html }
+    - { name: 16S line charts, url: /viz/taxonomy_SCE004/taxonomy_lines_16S.html }
+    - { name: ITS line charts, url: /viz/taxonomy_SCE004/taxonomy_lines_ITS.html }
+
+- name: Gut microbiome and amoxicillin
+  image: /assets/img/viz-gut.webp
+  summary: Gut bacteria of 70 healthy participants given amoxicillin-clavulanic acid for one week, with a probiotic or a placebo.
+  links:
+    - { name: Line charts, url: /viz/taxonomy_AAD/taxonomy_lines.html }
+    - { name: Bar charts, url: /viz/taxonomy_AAD/taxonomy_bars.html }

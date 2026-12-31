@@ -1,0 +1,18 @@
+<section class="section" id="pipelines">
+  <h2 class="section-title">Bioinformatics <span class="accent">pipelines</span></h2>
+  <ul class="pipeline-list">
+    {% for pipeline in site.data.pipelines %}
+    <li class="pipeline">
+      <div class="pipeline-name">
+        <h3>{% if pipeline.page %}<a href="{{ pipeline.page }}">{{ pipeline.name }}</a>{% else %}{{ pipeline.name }}{% endif %}</h3>
+        <p>{{ pipeline.data_type }}</p>
+      </div>
+      <div class="pipeline-body">
+        <p>{{ pipeline.summary }}</p>
+        {% if pipeline.links %}{% include links.html links=pipeline.links context=pipeline.name %}{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="more"><a href="/pipelines.html">How the pipelines work and what they need</a></p>
+</section>
