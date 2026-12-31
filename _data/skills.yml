@@ -3,6 +3,6 @@
 - name: Fields
   items: [Genomics, Clinical Genomics, Human Genetics, Metagenomics, Microbiome, Oncology, RNA-seq]
 - name: Methods
-  items: [Statistics, Machine learning, Data visualization, High performance computing]
+  items: [Statistics, Terabyte-scale data processing, Data visualization, High performance computing]
 - name: Workflow systems
   items: [Nextflow, GenPipes]
