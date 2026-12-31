@@ -1,5 +1,6 @@
 <section class="section" id="publications">
   <h2 class="section-title">Selected <span class="accent">publications</span></h2>
+  <p class="citations"><strong>{{ site.data.citations.citations }}</strong> citations · h-index <strong>{{ site.data.citations.h_index }}</strong> <span class="citations-source">(<a href="https://scholar.google.ca/citations?user=sbA3Bh8AAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a>, {{ site.data.citations.as_of }})</span></p>
   <ul class="publication-list">
     {% for paper in site.data.publications %}
     <li>

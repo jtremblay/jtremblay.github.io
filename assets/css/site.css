@@ -93,6 +93,11 @@ main:focus { outline: none; }
 .viz-body { padding: 24px 26px 28px; }
 .viz-body h2, .viz-body h3 { margin-bottom: 8px; font-size: 1.3rem; }
 
+.citations { margin: -16px 0 32px; font-size: 1.2rem; }
+.citations strong { font: 600 1.35rem/1 var(--heading); }
+.citations-source { font-size: 1rem; white-space: nowrap; }
+.citations-source a { display: inline-block; padding: 5px 0; }
+
 .publication-list li { display: grid; grid-template-columns: 84px 1fr; padding: 22px 0; border-top: 1px solid var(--line); }
 .publication-list li:last-child { border-bottom: 1px solid var(--line); }
 .publication-year { color: var(--accent); font: 600 1.1rem/1.6 var(--heading); }
