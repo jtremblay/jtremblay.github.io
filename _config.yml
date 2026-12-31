@@ -5,4 +5,4 @@ baseurl: ""
 author: Julien Tremblay
 
 highlighter: rouge
-exclude: [README.md, Rakefile, changelog.md, docs]
+exclude: [README.md, docs]
