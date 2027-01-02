@@ -1,6 +1,11 @@
 var formatYear = d3.timeFormat("%Y");
 var formatRound = d3.format(".0f");
 
+// The data has 2 where the exact number is not published (see parse_raw_data.R).
+function formatCount(n) {
+    return n == 2 ? "<5" : n;
+}
+
 function uniqueBy(arr, prop){
    return arr.reduce((a, d) => {
      if (!a.includes(d[prop])) { a.push(d[prop]); }
@@ -92,7 +97,7 @@ function areaCharts() {
                 .on("mousemove", mousemove)
                 .on("mouseout", mouseout)
                 .on("click", function(d){
-                    dispatcher.call("was_clicked", this, formatRound(xScale.invert(d3.mouse(this)[0])));
+                    dispatcher.call("was_clicked", this, getYearUnderMouse(this));
                 })
                 
             // Add X axis --> it is a date format
@@ -106,7 +111,7 @@ function areaCharts() {
                 .attr("class", "static_year")
                 .call(
                     d3.axisBottom(xScale)
-                    .ticks(3)
+                    .tickValues(xScale.ticks(3).filter(Number.isInteger))
                     .tickFormat(d3.format(".0f"))
                 )
                 .selectAll("text")
@@ -230,7 +235,7 @@ function areaCharts() {
                     .on("mousemove", mousemove)
                     .on("mouseout", mouseout)
                     .on("click", function(d){
-                        dispatcher.call("was_clicked", this, formatRound(xScale.invert(d3.mouse(this)[0])));
+                        dispatcher.call("was_clicked", this, getYearUnderMouse(this));
                     })
                     
                 // Add X axis --> it is a date format
@@ -244,7 +249,7 @@ function areaCharts() {
                     .attr("class", "static_year")
                     .call(
                         d3.axisBottom(xScale)
-                        .ticks(3)
+                        .tickValues(xScale.ticks(3).filter(Number.isInteger))
                         .tickFormat(d3.format(".0f"))
                     )
                     .selectAll("text")
@@ -371,6 +376,12 @@ function areaCharts() {
         return d.year;
     };  
 
+    // Nearest year, also when the mouse is over the axis labels.
+    function getYearUnderMouse(element) {
+        var x = Math.max(0, Math.min(width, d3.mouse(element)[0]));
+        return Math.round(xScale.invert(x));
+    }
+
     mouseover = function(){
         circle.attr("opacity", 1.0)
         d3.selectAll(".static_year")
@@ -388,7 +399,7 @@ function areaCharts() {
     
     mousemove = function() {
         var index, year;
-        year = xScale.invert(d3.mouse(this)[0])
+        year = getYearUnderMouse(this);
         index = 0;
         circle
             .attr("cx", xScale(year))
@@ -404,7 +415,7 @@ function areaCharts() {
             })
             .text(function(c) {
                 index = bisect(c.values, year, 0, c.values.length - 1);
-                return yValue(c.values[index]);
+                return formatCount(yValue(c.values[index]));
             });
         return curYear.attr("x", xScale(year)).text(formatRound(year));
     };

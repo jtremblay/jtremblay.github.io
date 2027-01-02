@@ -122,7 +122,7 @@ function barChart() {
                         content +=`
                             <table style="margin-top: 2.5px;">
                                 <tr><td>Name: </td><td style="text-align: right">`   + d.name + `</td></tr>
-                                <tr><td>Number: </td><td style="text-align: right">` + d.n + `</td></tr>
+                                <tr><td>Number: </td><td style="text-align: right">` + formatCount(d.n).toString().replace("<", "&lt;") + `</td></tr>
                             </table>
                         `;
                         return content;

@@ -3,10 +3,74 @@ body{
     //background-color:#a3a3c2;
 }
 #year{
+    display: inline-block;
+    margin-right: 15px;
     font-family: 'Monofett', cursive;
     //text-align: center;
     font-size:40px;
     font-color:#3973ac;
+}
+#btnAllYears{
+    vertical-align: super;
+}
+#period{
+    max-width: 700px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+#periodBar{
+    position: relative;
+    height: 24px;
+    margin-top: 5px;
+    border-radius: 4px;
+    background: linear-gradient(#ced4da, #ced4da) center / 100% 6px no-repeat;
+}
+#periodSelected{
+    position: absolute;
+    top: 9px;
+    height: 6px;
+    background: #17a2b8;
+}
+/* Two sliders on top of each other: only their handles react to the mouse. */
+#periodBar input{
+    position: absolute;
+    left: -10px;
+    width: calc(100% + 20px);
+    height: 24px;
+    margin: 0;
+    background: none;
+    pointer-events: none;
+    -webkit-appearance: none;
+    appearance: none;
+}
+#periodBar input::-webkit-slider-thumb{
+    width: 20px;
+    height: 20px;
+    border: 2px solid white;
+    border-radius: 50%;
+    background: #117a8b;
+    cursor: pointer;
+    pointer-events: auto;
+    -webkit-appearance: none;
+}
+#periodBar input::-moz-range-thumb{
+    box-sizing: border-box;
+    width: 20px;
+    height: 20px;
+    border: 2px solid white;
+    border-radius: 50%;
+    background: #117a8b;
+    cursor: pointer;
+    pointer-events: auto;
+}
+#periodBar input:focus{
+    outline: none;
+}
+#periodBar input:focus::-webkit-slider-thumb{
+    box-shadow: 0 0 0 3px #e68a00;
+}
+#periodBar input:focus::-moz-range-thumb{
+    box-shadow: 0 0 0 3px #e68a00;
 }
 .custom1 {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;

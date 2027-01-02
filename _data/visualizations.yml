@@ -7,7 +7,7 @@
 
 - name: First names in Québec
   image: /assets/img/viz-first-names.webp
-  summary: The 100 most popular first names given at birth in the province of Québec, from 1980 to 2019.
+  summary: The 100 most popular first names given at birth in the province of Québec, from 1980 to 2025.
   links:
     - { name: Explore the names, url: /viz/prenomsqc/prenomsqc.html }
 
