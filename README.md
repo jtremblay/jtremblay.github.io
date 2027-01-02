@@ -6,7 +6,7 @@ Most of the text lives in small files in `_data/`: `pipelines.yml`, `visualizati
 
 GitHub Pages rebuilds the site when `master` changes. There is no build step.
 
-Visitor statistics are at https://ubiomics.goatcounter.com (script in `_layouts/default.html`).
+Visitor statistics are at https://jtremblaygithubio.goatcounter.com (script in `_layouts/default.html`).
 
 ### Credits
 Fonts: Poppins and Mulish (SIL Open Font License, see `assets/fonts`). Profile icons: Simple Icons (CC0).
